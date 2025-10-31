@@ -1,16 +1,15 @@
-## Hi there 👋
+## 🌸 Hi there, I'm Zafira!
 
-<!--
-**nurainizafiraaa/nurainizafiraaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm just starting my journey in **data analytics and data science** — learning how data can tell stories, solve problems, and create impact.  
+I’m currently exploring Python, Power BI, and automation tools while building small projects to sharpen my skills. ✨
 
-Here are some ideas to get you started:
+### 🌱 What I'm learning
+- Data cleaning and exploration with **Python (Pandas, NumPy)**
+- Building **dashboards** using Power BI  
+- Simple **machine learning models** like regression and clustering  
+- Understanding **business insights** from data  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*(I’m still learning — so every project here is a small step forward!📚)*
+
+> “Everyone starts somewhere — and I’m happy to start here, learning with data.” 🌱🌷
+
