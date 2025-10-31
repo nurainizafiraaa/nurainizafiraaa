@@ -4,7 +4,7 @@ I'm just starting my journey in **data analytics and data science** — learning
 I’m currently exploring Python, Power BI, and automation tools while building small projects to sharpen my skills. ✨
 
 ### 🌱 What I'm learning
-- Data cleaning and exploration with **Python (Pandas, NumPy)**
+- Data cleaning and exploration with **Python (Pandas, NumPy, and its friends)**
 - Building **dashboards** using Power BI  
 - Simple **machine learning models** like regression and clustering  
 - Understanding **business insights** from data  
