@@ -9,7 +9,7 @@ I’m currently exploring Python, Power BI, and automation tools while building 
 - Simple **machine learning models** like regression and clustering  
 - Understanding **business insights** from data  
 
-*(I’m still learning — so every project here is a small step forward!📚)*
+*(I’m still learning, so every project in here is a small step forward!📚)*
 
-> “Everyone starts somewhere — and I’m happy to start here, learning with data.” 🌱🌷
+> “Everyone starts somewhere and I’m happy to start here, learning with data.” 🌱🌷
 
